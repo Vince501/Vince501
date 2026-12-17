@@ -8,6 +8,7 @@ Business analytics graduate student at the University of South Dakota with exper
 | --- | --- | --- |
 | [Seoul Bike Operational Analytics](https://github.com/Vince501/seoul-bike-operational-analytics) | Demand forecasting and illustrative fleet optimization | R, machine learning, linear programming |
 | [Maryland Vehicle Sales Forecasting](https://github.com/Vince501/maryland-vehicle-sales-forecasting) | Time-series model comparison and diagnostics | R, ARIMA, ETS |
+| [Airbnb Nightly Price Prediction](https://github.com/Vince501/airbnb-nightly-price-sas) | Host-grouped model validation | SAS, LASSO, trees |
 | [Singapore HDB Resale Prices](https://github.com/Vince501/Data-Mining-for-Managers) | Regression and price drivers | R, statistical modeling |
 | [Nike Financial Position](https://github.com/Vince501/Managerial-Finance-Project) | Capital budgeting and cost of capital | Financial analysis |
 | [Data Warehousing and Management](https://github.com/Vince501/Data-Warehousing-and-Management) | Relational design and SQL | T-SQL, data modeling |
