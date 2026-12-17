@@ -1,16 +1,23 @@
-## Hi there 👋
+# Vincent Mutungi
 
-<!--
-**Vince501/Vince501** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business analytics graduate student at the University of South Dakota with experience in business systems analysis. I work on forecasting, operational decisions, data modeling and financial analysis.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Focus | Tools |
+| --- | --- | --- |
+| [Seoul Bike Operational Analytics](https://github.com/Vince501/seoul-bike-operational-analytics) | Demand forecasting and illustrative fleet optimization | R, machine learning, linear programming |
+| [Maryland Vehicle Sales Forecasting](https://github.com/Vince501/maryland-vehicle-sales-forecasting) | Time-series model comparison and diagnostics | R, ARIMA, ETS |
+| [Singapore HDB Resale Prices](https://github.com/Vince501/Data-Mining-for-Managers) | Regression and price drivers | R, statistical modeling |
+| [Nike Financial Position](https://github.com/Vince501/Managerial-Finance-Project) | Capital budgeting and cost of capital | Financial analysis |
+| [Data Warehousing and Management](https://github.com/Vince501/Data-Warehousing-and-Management) | Relational design and SQL | T-SQL, data modeling |
+
+## Skills
+
+- Analytics and visualization with R, Python, SQL, Excel, Power BI and Tableau
+- Forecasting, regression, classification and model evaluation
+- Business requirements, process analysis, UAT and Agile delivery
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/vince501/)
